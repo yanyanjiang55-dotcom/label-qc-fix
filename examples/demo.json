@@ -1,0 +1,90 @@
+{
+  "imagePath": "demo.png",
+  "imageHeight": 180,
+  "imageWidth": 320,
+  "imageData": null,
+  "flags": {},
+  "shapes": [
+    {
+      "label": "greenhouse",
+      "shape_type": "polygon",
+      "points": [
+        [
+          24,
+          16
+        ],
+        [
+          292,
+          30
+        ],
+        [
+          292,
+          75
+        ],
+        [
+          24,
+          61
+        ]
+      ],
+      "flags": {}
+    },
+    {
+      "label": "greenhouse",
+      "shape_type": "polygon",
+      "points": [
+        [
+          24,
+          58
+        ],
+        [
+          292,
+          72
+        ],
+        [
+          292,
+          114
+        ],
+        [
+          24,
+          100
+        ]
+      ],
+      "flags": {}
+    },
+    {
+      "label": "greenhouse",
+      "shape_type": "polygon",
+      "points": [
+        [
+          24,
+          105
+        ],
+        [
+          292,
+          119
+        ],
+        [
+          292,
+          161
+        ],
+        [
+          24,
+          147
+        ],
+        [
+          24,
+          135
+        ],
+        [
+          28,
+          135
+        ],
+        [
+          24,
+          135
+        ]
+      ],
+      "flags": {}
+    }
+  ]
+}

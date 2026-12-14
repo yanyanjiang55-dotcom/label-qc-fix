@@ -1,0 +1,4 @@
+interface:
+  display_name: "Label QC Fix"
+  short_description: "Check LabelMe polygons and preview safe edits"
+  default_prompt: "Use $label-qc-fix to check my LabelMe annotations without editing them."

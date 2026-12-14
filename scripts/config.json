@@ -1,0 +1,9 @@
+{
+  "overlap_pixels": 20,
+  "overlap_ratio": 0.05,
+  "duplicate_iou": 0.9,
+  "min_area": 30,
+  "large_factor": 4,
+  "max_area_change": 0.05,
+  "epsilon": 0.7
+}
